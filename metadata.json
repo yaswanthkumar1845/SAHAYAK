@@ -1,0 +1,8 @@
+{
+  "name": "SAHAYAK - Women's Safety Ai",
+  "description": "An autonomous multi-modal agentic AI system designed for women’s safety and mental well-being, featuring real-time vision, audio, and mental health analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
